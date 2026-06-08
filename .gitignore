@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Chrome / Selenium debug artifacts
+data/raw/debug_*.html
+
+# Jupyter
+.ipynb_checkpoints/
